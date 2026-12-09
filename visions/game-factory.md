@@ -12,6 +12,8 @@ The flow is autonomous. Agents plan the work, a product-owner role settles produ
 
 **Owner attention** is needed only for three things: a real external action such as the store upload, a vision ruling when the vision is owner-held, and every remaining piece of work being blocked. Each is surfaced immediately, with the evidence to decide. Agent and tooling failures are the factory's to diagnose and retry; they never become owner tasks.
 
+**Visibility:** the owner can see every project in flight as a tree rooted at its intake agent, which stays for the life of the project, with each agent nested under the one that started it and openable live at any level. What needs the owner is recorded on the issue first and shown grouped by project. The view is a disposable projection; GitHub Issues remain the truth.
+
 ## Hard rules
 
 - **GitHub Issues is the only source of truth.** Runners, boards and sessions are disposable.
